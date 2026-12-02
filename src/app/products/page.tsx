@@ -11,7 +11,7 @@ import { PayGridShowcase } from "@/components/sections/PayGridShowcase";
 import { CTASection } from "@/components/sections/CTASection";
 
 export const metadata: Metadata = {
-  title: "Products — PayGrid",
+  title: "Products   PayGrid",
   description:
     "Discover PayGrid, Kolekt Systems Limited's pioneer payment collection and financial management application for schools, businesses, and institutions.",
 };

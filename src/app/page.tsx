@@ -20,7 +20,7 @@ import { CTASection } from "@/components/sections/CTASection";
 
 const CAPABILITY_BAR = [
   { icon: Code2, label: "Custom Software" },
-  { icon: Landmark, label: "PayGrid Payments" },
+  { icon: Landmark, label: "Data Analytics" },
   { icon: Network, label: "API Integrations" },
   { icon: Workflow, label: "Business Automation" },
   { icon: Compass, label: "IT Advisory" },
@@ -78,7 +78,7 @@ export default function HomePage() {
               <HeroEnter delay={0.14} className="w-full max-w-md">
                 <div className="frosted-card flex flex-col justify-between rounded-2xl border border-border-subtle p-6 shadow-lg shadow-brand-charcoal/[0.06]">
                   <p className="text-[15px] leading-relaxed text-ink-body">
-                    &ldquo;Technology that moves business—reliable software,
+                    &ldquo;Technology that moves business reliable software,
                     clean integrations, and practical systems built for real
                     operations.&rdquo;
                   </p>
@@ -149,7 +149,7 @@ export default function HomePage() {
             businesses, payments, and decisions.{" "}
             <span className="text-ink-subtle">
               Kolekt pairs practical IT advisory with disciplined
-              engineering—removing operational friction and delivering
+              engineering removing operational friction and delivering
               dependable systems built for everyday scale.
             </span>
           </p>
